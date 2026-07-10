@@ -1,0 +1,23 @@
+{
+  "id": "kokoro_es_dora",
+  "name": "Spanish - Dora",
+  "engine": "kokoro",
+  "language": "es",
+  "language_name": "Spanish",
+  "type": "Model speaker",
+  "install_type": "engine_builtin",
+  "preview_audio": "",
+  "ref_audio": "",
+  "ref_text": "La luna esta preciosa esta noche.",
+  "engine_voice_id": "ef_dora",
+  "speaker_id": "ef_dora",
+  "model_id": "",
+  "tags": [
+    "spanish",
+    "female",
+    "kokoro",
+    "audiobook"
+  ],
+  "source": "LocalText2Voice engine preset",
+  "license_note": "Built into the selected local TTS model. Preview audio can be generated later."
+}

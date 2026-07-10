@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LocalText2Voice gallery voice",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "engine",
+    "language",
+    "install_type"
+  ]
+}

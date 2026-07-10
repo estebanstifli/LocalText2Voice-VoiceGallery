@@ -1,0 +1,22 @@
+{
+  "id": "kokoro_it_sara",
+  "name": "Italian - Sara",
+  "engine": "kokoro",
+  "language": "it",
+  "language_name": "Italian",
+  "type": "Model speaker",
+  "install_type": "engine_builtin",
+  "preview_audio": "",
+  "ref_audio": "",
+  "ref_text": "La luna e bellissima stasera.",
+  "engine_voice_id": "if_sara",
+  "speaker_id": "if_sara",
+  "model_id": "",
+  "tags": [
+    "italian",
+    "female",
+    "kokoro"
+  ],
+  "source": "LocalText2Voice engine preset",
+  "license_note": "Built into the selected local TTS model. Preview audio can be generated later."
+}

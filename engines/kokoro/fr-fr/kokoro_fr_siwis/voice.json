@@ -1,0 +1,21 @@
+{
+  "id": "kokoro_fr_siwis",
+  "name": "French - Siwis",
+  "engine": "kokoro",
+  "language": "fr-fr",
+  "language_name": "French",
+  "type": "Model speaker",
+  "install_type": "engine_builtin",
+  "preview_audio": "",
+  "ref_audio": "",
+  "ref_text": "La lune est magnifique ce soir.",
+  "engine_voice_id": "ff_siwis",
+  "speaker_id": "ff_siwis",
+  "model_id": "",
+  "tags": [
+    "french",
+    "kokoro"
+  ],
+  "source": "LocalText2Voice engine preset",
+  "license_note": "Built into the selected local TTS model. Preview audio can be generated later."
+}

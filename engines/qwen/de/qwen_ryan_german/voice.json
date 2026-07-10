@@ -1,0 +1,21 @@
+{
+  "id": "qwen_ryan_german",
+  "name": "Ryan - German",
+  "engine": "qwen",
+  "language": "de",
+  "language_name": "German",
+  "type": "Model speaker",
+  "install_type": "engine_builtin",
+  "preview_audio": "",
+  "ref_audio": "",
+  "ref_text": "Der Mond ist heute Nacht wunderschoen.",
+  "engine_voice_id": "Ryan",
+  "speaker_id": "Ryan",
+  "model_id": "custom_voice_0_6b",
+  "tags": [
+    "german",
+    "qwen"
+  ],
+  "source": "LocalText2Voice engine preset",
+  "license_note": "Built into the selected local TTS model. Preview audio can be generated later."
+}

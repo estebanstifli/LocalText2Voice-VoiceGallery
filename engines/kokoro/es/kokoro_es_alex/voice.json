@@ -1,0 +1,23 @@
+{
+  "id": "kokoro_es_alex",
+  "name": "Spanish - Alex",
+  "engine": "kokoro",
+  "language": "es",
+  "language_name": "Spanish",
+  "type": "Model speaker",
+  "install_type": "engine_builtin",
+  "preview_audio": "",
+  "ref_audio": "",
+  "ref_text": "La luna esta preciosa esta noche.",
+  "engine_voice_id": "em_alex",
+  "speaker_id": "em_alex",
+  "model_id": "",
+  "tags": [
+    "spanish",
+    "male",
+    "kokoro",
+    "course"
+  ],
+  "source": "LocalText2Voice engine preset",
+  "license_note": "Built into the selected local TTS model. Preview audio can be generated later."
+}

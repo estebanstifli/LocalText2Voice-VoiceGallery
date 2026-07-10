@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "engine": "kokoro",
+  "voices": [
+    "es/kokoro_es_dora/voice.json",
+    "es/kokoro_es_alex/voice.json",
+    "en-us/kokoro_en_heart/voice.json",
+    "fr-fr/kokoro_fr_siwis/voice.json",
+    "it/kokoro_it_sara/voice.json"
+  ]
+}

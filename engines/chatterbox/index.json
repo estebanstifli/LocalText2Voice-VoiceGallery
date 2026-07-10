@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "engine": "chatterbox",
+  "voices": [
+    "en/chatterbox_abigail/voice.json",
+    "en/chatterbox_adrian/voice.json",
+    "en/chatterbox_alice/voice.json",
+    "en/chatterbox_connor/voice.json",
+    "en/chatterbox_elena/voice.json",
+    "en/chatterbox_gabriel/voice.json"
+  ]
+}

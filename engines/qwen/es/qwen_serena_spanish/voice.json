@@ -1,0 +1,23 @@
+{
+  "id": "qwen_serena_spanish",
+  "name": "Serena - Spanish",
+  "engine": "qwen",
+  "language": "es",
+  "language_name": "Spanish",
+  "type": "Model speaker",
+  "install_type": "engine_builtin",
+  "preview_audio": "",
+  "ref_audio": "",
+  "ref_text": "La luna esta preciosa esta noche.",
+  "engine_voice_id": "Serena",
+  "speaker_id": "Serena",
+  "model_id": "custom_voice_0_6b",
+  "tags": [
+    "spanish",
+    "qwen",
+    "expressive",
+    "course"
+  ],
+  "source": "LocalText2Voice engine preset",
+  "license_note": "Built into the selected local TTS model. Preview audio can be generated later."
+}

@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "engine": "omnivoice",
+  "voices": [
+    "en/omnivoice_abigail/voice.json",
+    "en/omnivoice_adrian/voice.json",
+    "en/omnivoice_alice/voice.json",
+    "en/omnivoice_connor/voice.json"
+  ]
+}

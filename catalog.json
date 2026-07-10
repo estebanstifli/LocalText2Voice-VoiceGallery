@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "name": "LocalText2Voice Voice Gallery",
+  "description": "Previewable and installable voice catalog for LocalText2Voice.",
+  "indexes": [
+    "engines/chatterbox/index.json",
+    "engines/omnivoice/index.json",
+    "engines/kokoro/index.json",
+    "engines/qwen/index.json"
+  ],
+  "voices": []
+}
