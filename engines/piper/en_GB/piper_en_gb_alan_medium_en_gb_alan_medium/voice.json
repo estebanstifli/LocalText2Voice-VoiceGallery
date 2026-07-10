@@ -1,0 +1,27 @@
+{
+  "id": "piper_en_gb_alan_medium_en_gb_alan_medium",
+  "name": "en_GB - alan (medium)",
+  "engine": "piper",
+  "language": "en_GB",
+  "language_name": "en_GB",
+  "type": "Piper model",
+  "install_type": "engine_builtin",
+  "preview_audio": "preview.wav",
+  "ref_audio": "",
+  "ref_text": "The moon looks beautiful tonight.",
+  "engine_voice_id": "en_GB/alan/medium/en_GB-alan-medium.onnx",
+  "speaker_id": "en_GB/alan/medium/en_GB-alan-medium.onnx",
+  "model_id": "piper",
+  "short_description": "Offline Piper voice model",
+  "gender": "",
+  "age_style": "",
+  "voice_style": "local_offline",
+  "tags": [
+    "en_GB",
+    "piper",
+    "offline",
+    "local"
+  ],
+  "source": "Local Piper voice discovery",
+  "license_note": "Piper voice model metadata. Check the original model license before redistribution."
+}

@@ -1,12 +1,97 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "LocalText2Voice gallery voice",
+  "$id": "https://raw.githubusercontent.com/estebanstifli/LocalText2Voice-VoiceGallery/main/schema/voice.schema.json",
+  "title": "LocalText2Voice Gallery Voice",
   "type": "object",
   "required": [
     "id",
     "name",
     "engine",
     "language",
+    "language_name",
+    "type",
     "install_type"
-  ]
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_\\-]*$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "engine": {
+      "type": "string",
+      "minLength": 1
+    },
+    "language": {
+      "type": "string"
+    },
+    "language_name": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string"
+    },
+    "install_type": {
+      "type": "string",
+      "enum": ["engine_builtin", "reference_audio", "piper_model"]
+    },
+    "preview_audio": {
+      "type": "string"
+    },
+    "ref_audio": {
+      "type": "string"
+    },
+    "ref_text": {
+      "type": "string"
+    },
+    "engine_voice_id": {
+      "type": "string"
+    },
+    "speaker_id": {
+      "type": "string"
+    },
+    "model_id": {
+      "type": "string"
+    },
+    "short_description": {
+      "type": "string"
+    },
+    "gender": {
+      "type": "string"
+    },
+    "age_style": {
+      "type": "string"
+    },
+    "voice_style": {
+      "type": "string"
+    },
+    "style_description": {
+      "type": "string"
+    },
+    "instruct": {
+      "type": "string"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "mode": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "source_repo": {
+      "type": "string"
+    },
+    "license_note": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
 }

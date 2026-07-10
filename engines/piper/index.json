@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "engine": "piper",
+  "voices": [
+    "en_GB/piper_en_gb_alan_medium_en_gb_alan_medium/voice.json",
+    "es_AR/piper_es_ar_daniela_high_es_ar_daniela_high/voice.json",
+    "es_ES/piper_es_es_davefx_medium_es_es_davefx_medium/voice.json"
+  ]
+}

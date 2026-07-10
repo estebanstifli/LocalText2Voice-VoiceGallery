@@ -1,0 +1,27 @@
+{
+  "id": "piper_es_ar_daniela_high_es_ar_daniela_high",
+  "name": "es_AR - daniela (high)",
+  "engine": "piper",
+  "language": "es_AR",
+  "language_name": "es_AR",
+  "type": "Piper model",
+  "install_type": "engine_builtin",
+  "preview_audio": "preview.wav",
+  "ref_audio": "",
+  "ref_text": "La luna esta preciosa esta noche.",
+  "engine_voice_id": "es_AR/daniela/high/es_AR-daniela-high.onnx",
+  "speaker_id": "es_AR/daniela/high/es_AR-daniela-high.onnx",
+  "model_id": "piper",
+  "short_description": "Offline Piper voice model",
+  "gender": "",
+  "age_style": "",
+  "voice_style": "local_offline",
+  "tags": [
+    "es_AR",
+    "piper",
+    "offline",
+    "local"
+  ],
+  "source": "Local Piper voice discovery",
+  "license_note": "Piper voice model metadata. Check the original model license before redistribution."
+}

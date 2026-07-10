@@ -1,0 +1,27 @@
+{
+  "id": "kokoro_em_santa",
+  "name": "Spanish - Santa",
+  "engine": "kokoro",
+  "language": "es",
+  "language_name": "Spanish",
+  "type": "Model speaker",
+  "install_type": "engine_builtin",
+  "preview_audio": "",
+  "ref_audio": "",
+  "ref_text": "La luna esta preciosa esta noche.",
+  "engine_voice_id": "em_santa",
+  "speaker_id": "em_santa",
+  "model_id": "",
+  "short_description": "Built-in model speaker",
+  "gender": "",
+  "age_style": "",
+  "voice_style": "",
+  "tags": [
+    "spanish",
+    "kokoro",
+    "offline",
+    "local"
+  ],
+  "source": "LocalText2Voice engine preset",
+  "license_note": "Built into the selected local TTS model. Preview audio can be generated later."
+}

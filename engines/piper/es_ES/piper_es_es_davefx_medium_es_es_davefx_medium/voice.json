@@ -1,0 +1,27 @@
+{
+  "id": "piper_es_es_davefx_medium_es_es_davefx_medium",
+  "name": "es_ES - davefx (medium)",
+  "engine": "piper",
+  "language": "es_ES",
+  "language_name": "es_ES",
+  "type": "Piper model",
+  "install_type": "engine_builtin",
+  "preview_audio": "preview.wav",
+  "ref_audio": "",
+  "ref_text": "La luna esta preciosa esta noche.",
+  "engine_voice_id": "es_ES/davefx/medium/es_ES-davefx-medium.onnx",
+  "speaker_id": "es_ES/davefx/medium/es_ES-davefx-medium.onnx",
+  "model_id": "piper",
+  "short_description": "Offline Piper voice model",
+  "gender": "",
+  "age_style": "",
+  "voice_style": "local_offline",
+  "tags": [
+    "es_ES",
+    "piper",
+    "offline",
+    "local"
+  ],
+  "source": "Local Piper voice discovery",
+  "license_note": "Piper voice model metadata. Check the original model license before redistribution."
+}

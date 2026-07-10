@@ -1,0 +1,27 @@
+{
+  "id": "qwen_aiden_french",
+  "name": "Aiden - French",
+  "engine": "qwen",
+  "language": "fr",
+  "language_name": "French",
+  "type": "Model speaker",
+  "install_type": "engine_builtin",
+  "preview_audio": "",
+  "ref_audio": "",
+  "ref_text": "La lune est magnifique ce soir.",
+  "engine_voice_id": "Aiden",
+  "speaker_id": "Aiden",
+  "model_id": "custom_voice_0_6b",
+  "short_description": "Built-in model speaker",
+  "gender": "",
+  "age_style": "",
+  "voice_style": "",
+  "tags": [
+    "french",
+    "qwen",
+    "expressive",
+    "multilingual"
+  ],
+  "source": "LocalText2Voice engine preset",
+  "license_note": "Built into the selected local TTS model. Preview audio can be generated later."
+}

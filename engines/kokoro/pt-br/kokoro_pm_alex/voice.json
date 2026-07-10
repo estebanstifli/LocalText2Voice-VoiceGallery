@@ -1,0 +1,27 @@
+{
+  "id": "kokoro_pm_alex",
+  "name": "Portuguese - Alex",
+  "engine": "kokoro",
+  "language": "pt-br",
+  "language_name": "Portuguese",
+  "type": "Model speaker",
+  "install_type": "engine_builtin",
+  "preview_audio": "",
+  "ref_audio": "",
+  "ref_text": "A lua esta linda esta noite.",
+  "engine_voice_id": "pm_alex",
+  "speaker_id": "pm_alex",
+  "model_id": "",
+  "short_description": "Built-in model speaker",
+  "gender": "",
+  "age_style": "",
+  "voice_style": "",
+  "tags": [
+    "portuguese",
+    "kokoro",
+    "offline",
+    "local"
+  ],
+  "source": "LocalText2Voice engine preset",
+  "license_note": "Built into the selected local TTS model. Preview audio can be generated later."
+}

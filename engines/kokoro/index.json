@@ -2,10 +2,27 @@
   "schema_version": 1,
   "engine": "kokoro",
   "voices": [
+    "en-us/kokoro_en_heart/voice.json",
+    "en-us/kokoro_af_sarah/voice.json",
+    "en-us/kokoro_af_bella/voice.json",
+    "en-us/kokoro_af_nicole/voice.json",
+    "en-us/kokoro_af_sky/voice.json",
+    "en-us/kokoro_am_adam/voice.json",
+    "en-us/kokoro_am_michael/voice.json",
+    "en-gb/kokoro_bf_emma/voice.json",
+    "en-gb/kokoro_bf_isabella/voice.json",
+    "en-gb/kokoro_bm_george/voice.json",
+    "en-gb/kokoro_bm_lewis/voice.json",
     "es/kokoro_es_dora/voice.json",
     "es/kokoro_es_alex/voice.json",
-    "en-us/kokoro_en_heart/voice.json",
+    "es/kokoro_em_santa/voice.json",
     "fr-fr/kokoro_fr_siwis/voice.json",
-    "it/kokoro_it_sara/voice.json"
+    "hi/kokoro_hf_alpha/voice.json",
+    "hi/kokoro_hf_beta/voice.json",
+    "it/kokoro_it_sara/voice.json",
+    "it/kokoro_im_nicola/voice.json",
+    "pt-br/kokoro_pf_dora/voice.json",
+    "pt-br/kokoro_pm_alex/voice.json",
+    "zh/kokoro_zf_xiaobei/voice.json"
   ]
 }

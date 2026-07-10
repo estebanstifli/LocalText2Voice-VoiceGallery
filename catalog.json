@@ -6,7 +6,8 @@
     "engines/chatterbox/index.json",
     "engines/omnivoice/index.json",
     "engines/kokoro/index.json",
-    "engines/qwen/index.json"
+    "engines/qwen/index.json",
+    "engines/piper/index.json"
   ],
   "voices": []
 }

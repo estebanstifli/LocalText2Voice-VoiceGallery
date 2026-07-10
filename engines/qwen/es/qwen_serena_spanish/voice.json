@@ -20,7 +20,7 @@
     "spanish",
     "qwen",
     "expressive",
-    "course"
+    "multilingual"
   ],
   "source": "LocalText2Voice engine preset",
   "license_note": "Built into the selected local TTS model. Preview audio can be generated later."

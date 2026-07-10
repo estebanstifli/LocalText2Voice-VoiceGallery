@@ -1,0 +1,27 @@
+{
+  "id": "kokoro_af_sky",
+  "name": "American English - Sky",
+  "engine": "kokoro",
+  "language": "en-us",
+  "language_name": "English",
+  "type": "Model speaker",
+  "install_type": "engine_builtin",
+  "preview_audio": "",
+  "ref_audio": "",
+  "ref_text": "The moon looks beautiful tonight.",
+  "engine_voice_id": "af_sky",
+  "speaker_id": "af_sky",
+  "model_id": "",
+  "short_description": "Built-in model speaker",
+  "gender": "",
+  "age_style": "",
+  "voice_style": "",
+  "tags": [
+    "english",
+    "kokoro",
+    "offline",
+    "local"
+  ],
+  "source": "LocalText2Voice engine preset",
+  "license_note": "Built into the selected local TTS model. Preview audio can be generated later."
+}
