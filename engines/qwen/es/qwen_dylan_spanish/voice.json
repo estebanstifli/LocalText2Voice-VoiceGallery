@@ -6,7 +6,7 @@
   "language_name": "Spanish",
   "type": "Model speaker",
   "install_type": "engine_builtin",
-  "preview_audio": "",
+  "preview_audio": "preview.wav",
   "ref_audio": "",
   "ref_text": "La luna esta preciosa esta noche.",
   "engine_voice_id": "Dylan",

@@ -6,7 +6,7 @@
   "language_name": "English",
   "type": "Model speaker",
   "install_type": "engine_builtin",
-  "preview_audio": "",
+  "preview_audio": "preview.wav",
   "ref_audio": "",
   "ref_text": "The moon looks beautiful tonight.",
   "engine_voice_id": "bm_george",

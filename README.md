@@ -6,9 +6,13 @@ Current seed:
 
 - Chatterbox reference voices with previews.
 - OmniVoice reference and designed voices with previews.
-- Kokoro built-in model speakers, with a curated preview subset.
-- Qwen built-in speaker/language combinations, with a curated preview subset.
+- Kokoro built-in model speakers with generated previews where supported by the local backend.
+- Qwen built-in speaker/language combinations with generated previews.
 - Piper voices discovered from the LocalText2Voice development workspace with previews.
+
+Current preview coverage: 144 of 145 catalog entries. The only missing preview
+is `kokoro_zf_xiaobei`, because the current Kokoro/espeak backend does not
+support language `zh`.
 
 Validate before pushing:
 

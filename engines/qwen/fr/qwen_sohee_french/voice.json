@@ -6,7 +6,7 @@
   "language_name": "French",
   "type": "Model speaker",
   "install_type": "engine_builtin",
-  "preview_audio": "",
+  "preview_audio": "preview.wav",
   "ref_audio": "",
   "ref_text": "La lune est magnifique ce soir.",
   "engine_voice_id": "Sohee",

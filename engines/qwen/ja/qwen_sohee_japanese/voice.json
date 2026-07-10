@@ -6,7 +6,7 @@
   "language_name": "Japanese",
   "type": "Model speaker",
   "install_type": "engine_builtin",
-  "preview_audio": "",
+  "preview_audio": "preview.wav",
   "ref_audio": "",
   "ref_text": "今夜の月はとてもきれいです。",
   "engine_voice_id": "Sohee",
