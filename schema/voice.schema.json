@@ -74,6 +74,12 @@
     "instruct": {
       "type": "string"
     },
+    "compatible_engines": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
     "tags": {
       "type": "array",
       "items": {

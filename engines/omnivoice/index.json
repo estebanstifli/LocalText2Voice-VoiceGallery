@@ -1,6 +1,9 @@
 {
   "schema_version": 1,
   "engine": "omnivoice",
+  "compatible_engines": [
+    "chatterbox"
+  ],
   "voices": [
     "en/omnivoice_abigail/voice.json",
     "en/omnivoice_adrian/voice.json",
