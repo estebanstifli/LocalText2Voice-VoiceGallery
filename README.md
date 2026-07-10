@@ -10,9 +10,7 @@ Current seed:
 - Qwen built-in speaker/language combinations with generated previews.
 - Piper voices discovered from the LocalText2Voice development workspace with previews.
 
-Current preview coverage: 138 of 139 direct catalog entries. The only missing preview
-is `kokoro_zf_xiaobei`, because the current Kokoro/espeak backend does not
-support language `zh`.
+Current preview coverage: 138 of 138 direct catalog entries.
 
 Validate before pushing:
 

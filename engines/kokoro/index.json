@@ -22,7 +22,6 @@
     "it/kokoro_it_sara/voice.json",
     "it/kokoro_im_nicola/voice.json",
     "pt-br/kokoro_pf_dora/voice.json",
-    "pt-br/kokoro_pm_alex/voice.json",
-    "zh/kokoro_zf_xiaobei/voice.json"
+    "pt-br/kokoro_pm_alex/voice.json"
   ]
 }
