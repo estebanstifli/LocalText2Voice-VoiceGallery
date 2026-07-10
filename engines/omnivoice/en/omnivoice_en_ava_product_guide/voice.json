@@ -1,0 +1,31 @@
+{
+  "id": "omnivoice_en_ava_product_guide",
+  "name": "Ava",
+  "engine": "omnivoice",
+  "language": "en",
+  "language_name": "English",
+  "type": "Designed voice",
+  "install_type": "engine_builtin",
+  "preview_audio": "preview.wav",
+  "ref_audio": "",
+  "ref_text": "Let me guide you through the next step in a simple and friendly way.",
+  "engine_voice_id": "design",
+  "speaker_id": "",
+  "model_id": "omnivoice",
+  "short_description": "Friendly product guide",
+  "gender": "female",
+  "age_style": "young_adult",
+  "voice_style": "warm_explainer",
+  "style_description": "A friendly, modern female product guide. Warm, clear, helpful, and conversational for tutorials, onboarding, and SaaS explainers.",
+  "instruct": "female, young adult, moderate pitch",
+  "tags": [
+    "english",
+    "female",
+    "explainer",
+    "tutorial",
+    "friendly"
+  ],
+  "mode": "voice_design",
+  "source": "LocalText2Voice synthetic voice design preset",
+  "license_note": "Synthetic voice design preset. Do not use cloned third-party voices without permission."
+}

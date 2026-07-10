@@ -1,0 +1,31 @@
+{
+  "id": "omnivoice_es_valeria_audiolibro",
+  "name": "Valeria",
+  "engine": "omnivoice",
+  "language": "es",
+  "language_name": "Spanish",
+  "type": "Designed voice",
+  "install_type": "engine_builtin",
+  "preview_audio": "preview.wav",
+  "ref_audio": "",
+  "ref_text": "La carta permanecía sobre la mesa, como si todavía respirara.",
+  "engine_voice_id": "design",
+  "speaker_id": "",
+  "model_id": "omnivoice",
+  "short_description": "Audiolibro íntimo y elegante",
+  "gender": "female",
+  "age_style": "adult",
+  "voice_style": "literary_audiobook",
+  "style_description": "Voz femenina elegante, íntima y literaria. Lectura expresiva pero contenida, perfecta para audiolibros, novela y narración emocional.",
+  "instruct": "female, middle-aged, moderate pitch",
+  "tags": [
+    "spanish",
+    "female",
+    "audiobook",
+    "literary",
+    "warm"
+  ],
+  "mode": "voice_design",
+  "source": "LocalText2Voice synthetic voice design preset",
+  "license_note": "Synthetic voice design preset. Do not use cloned third-party voices without permission."
+}

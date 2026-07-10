@@ -1,0 +1,31 @@
+{
+  "id": "omnivoice_en_harold_storyteller",
+  "name": "Harold",
+  "engine": "omnivoice",
+  "language": "en",
+  "language_name": "English",
+  "type": "Designed voice",
+  "install_type": "engine_builtin",
+  "preview_audio": "preview.wav",
+  "ref_audio": "",
+  "ref_text": "Sit by the fire, and I will tell you how the old road was found.",
+  "engine_voice_id": "design",
+  "speaker_id": "",
+  "model_id": "omnivoice",
+  "short_description": "Wise old storyteller",
+  "gender": "male",
+  "age_style": "elderly",
+  "voice_style": "warm_storyteller",
+  "style_description": "A wise elderly male storyteller with a warm, patient tone, gentle roughness, and classic audiobook pacing.",
+  "instruct": "male, elderly, low pitch",
+  "tags": [
+    "english",
+    "male",
+    "elderly",
+    "storyteller",
+    "audiobook"
+  ],
+  "mode": "voice_design",
+  "source": "LocalText2Voice synthetic voice design preset",
+  "license_note": "Synthetic voice design preset. Do not use cloned third-party voices without permission."
+}

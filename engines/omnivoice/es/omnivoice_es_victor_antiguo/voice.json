@@ -1,0 +1,32 @@
+{
+  "id": "omnivoice_es_victor_antiguo",
+  "name": "Victor",
+  "engine": "omnivoice",
+  "language": "es",
+  "language_name": "Spanish",
+  "type": "Designed voice",
+  "install_type": "engine_builtin",
+  "preview_audio": "preview.wav",
+  "ref_audio": "",
+  "ref_text": "Desde lo profundo de la tierra, una voz antigua despierta.",
+  "engine_voice_id": "design",
+  "speaker_id": "",
+  "model_id": "omnivoice",
+  "short_description": "Profundo, malévolo y antiguo",
+  "gender": "male",
+  "age_style": "ancient",
+  "voice_style": "dark_character",
+  "style_description": "Voz masculina profunda, antigua y malévola. Lenta, grave, oscura y cinematográfica, perfecta para personajes, fantasía, terror y animación.",
+  "instruct": "male, elderly, very low pitch",
+  "tags": [
+    "spanish",
+    "male",
+    "deep",
+    "dark",
+    "character",
+    "fantasy"
+  ],
+  "mode": "voice_design",
+  "source": "LocalText2Voice synthetic voice design preset",
+  "license_note": "Synthetic voice design preset. Do not use cloned third-party voices without permission."
+}

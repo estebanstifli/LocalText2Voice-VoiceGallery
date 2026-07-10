@@ -1,0 +1,32 @@
+{
+  "id": "omnivoice_es_mateo_trailer",
+  "name": "Mateo",
+  "engine": "omnivoice",
+  "language": "es",
+  "language_name": "Spanish",
+  "type": "Designed voice",
+  "install_type": "engine_builtin",
+  "preview_audio": "preview.wav",
+  "ref_audio": "",
+  "ref_text": "Este verano, una decisión cambiará el destino de todos.",
+  "engine_voice_id": "design",
+  "speaker_id": "",
+  "model_id": "omnivoice",
+  "short_description": "Tráiler épico cinematográfico",
+  "gender": "male",
+  "age_style": "adult",
+  "voice_style": "cinematic_trailer",
+  "style_description": "Voz masculina potente de tráiler cinematográfico. Profunda, intensa, con suspense, impacto y ritmo dramático.",
+  "instruct": "male, middle-aged, low pitch",
+  "tags": [
+    "spanish",
+    "male",
+    "trailer",
+    "cinematic",
+    "deep",
+    "promo"
+  ],
+  "mode": "voice_design",
+  "source": "LocalText2Voice synthetic voice design preset",
+  "license_note": "Synthetic voice design preset. Do not use cloned third-party voices without permission."
+}

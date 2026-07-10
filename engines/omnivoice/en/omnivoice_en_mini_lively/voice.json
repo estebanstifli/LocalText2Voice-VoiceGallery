@@ -1,0 +1,32 @@
+{
+  "id": "omnivoice_en_mini_lively",
+  "name": "Mini",
+  "engine": "omnivoice",
+  "language": "en",
+  "language_name": "English",
+  "type": "Designed voice",
+  "install_type": "engine_builtin",
+  "preview_audio": "preview.wav",
+  "ref_audio": "",
+  "ref_text": "Hi, I am Mini, and today we are going on a tiny adventure.",
+  "engine_voice_id": "design",
+  "speaker_id": "",
+  "model_id": "omnivoice",
+  "short_description": "Lively cute little female",
+  "gender": "female",
+  "age_style": "child",
+  "voice_style": "playful_character",
+  "style_description": "A lively, adorable little girl character voice bursting with energy, innocent charm, playful giggles, and animated storytelling warmth.",
+  "instruct": "female, child, high pitch",
+  "tags": [
+    "english",
+    "female",
+    "child",
+    "cute",
+    "animation",
+    "edtech"
+  ],
+  "mode": "voice_design",
+  "source": "LocalText2Voice synthetic voice design preset",
+  "license_note": "Synthetic voice design preset. Do not use cloned third-party voices without permission."
+}

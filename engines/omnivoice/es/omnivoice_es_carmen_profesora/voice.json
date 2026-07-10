@@ -1,0 +1,31 @@
+{
+  "id": "omnivoice_es_carmen_profesora",
+  "name": "Carmen",
+  "engine": "omnivoice",
+  "language": "es",
+  "language_name": "Spanish",
+  "type": "Designed voice",
+  "install_type": "engine_builtin",
+  "preview_audio": "preview.wav",
+  "ref_audio": "",
+  "ref_text": "Vamos paso a paso, porque aprender también puede ser sencillo.",
+  "engine_voice_id": "design",
+  "speaker_id": "",
+  "model_id": "omnivoice",
+  "short_description": "Profesora cercana y paciente",
+  "gender": "female",
+  "age_style": "mature",
+  "voice_style": "educational",
+  "style_description": "Voz femenina madura, cercana y paciente. Explica con claridad, amabilidad y calma, ideal para cursos, tutoriales y educación.",
+  "instruct": "female, middle-aged, moderate pitch",
+  "tags": [
+    "spanish",
+    "female",
+    "teacher",
+    "education",
+    "patient"
+  ],
+  "mode": "voice_design",
+  "source": "LocalText2Voice synthetic voice design preset",
+  "license_note": "Synthetic voice design preset. Do not use cloned third-party voices without permission."
+}

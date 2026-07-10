@@ -1,0 +1,32 @@
+{
+  "id": "omnivoice_es_sandra_dinamica",
+  "name": "Sandra",
+  "engine": "omnivoice",
+  "language": "es",
+  "language_name": "Spanish",
+  "type": "Designed voice",
+  "install_type": "engine_builtin",
+  "preview_audio": "preview.wav",
+  "ref_audio": "",
+  "ref_text": "Hola, soy Sandra, una voz dinámica y llena de energía para tus podcasts.",
+  "engine_voice_id": "design",
+  "speaker_id": "",
+  "model_id": "omnivoice",
+  "short_description": "Dinámica, atractiva y enérgica",
+  "gender": "female",
+  "age_style": "young_adult",
+  "voice_style": "energetic_promo",
+  "style_description": "Voz femenina joven, dinámica, atractiva y llena de carisma. Persuasiva y enérgica, ideal para promociones, llamadas a la acción y presentaciones comerciales.",
+  "instruct": "female, young adult, high pitch",
+  "tags": [
+    "spanish",
+    "female",
+    "young",
+    "energetic",
+    "promo",
+    "podcast"
+  ],
+  "mode": "voice_design",
+  "source": "LocalText2Voice synthetic voice design preset",
+  "license_note": "Synthetic voice design preset. Do not use cloned third-party voices without permission."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "omnivoice_en_evelyn_documentary",
+  "name": "Evelyn",
+  "engine": "omnivoice",
+  "language": "en",
+  "language_name": "English",
+  "type": "Designed voice",
+  "install_type": "engine_builtin",
+  "preview_audio": "preview.wav",
+  "ref_audio": "",
+  "ref_text": "Across the quiet valley, history still whispers through every stone.",
+  "engine_voice_id": "design",
+  "speaker_id": "",
+  "model_id": "omnivoice",
+  "short_description": "Calm documentary narrator",
+  "gender": "female",
+  "age_style": "mature",
+  "voice_style": "calm_documentary",
+  "style_description": "A calm, intelligent female documentary narrator. Clear, measured, trustworthy, and elegant for educational videos and long-form history.",
+  "instruct": "female, middle-aged, moderate pitch",
+  "tags": [
+    "english",
+    "female",
+    "documentary",
+    "education",
+    "calm"
+  ],
+  "mode": "voice_design",
+  "source": "LocalText2Voice synthetic voice design preset",
+  "license_note": "Synthetic voice design preset. Do not use cloned third-party voices without permission."
+}

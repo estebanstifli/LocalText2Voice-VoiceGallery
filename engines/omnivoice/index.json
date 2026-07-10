@@ -5,6 +5,26 @@
     "en/omnivoice_abigail/voice.json",
     "en/omnivoice_adrian/voice.json",
     "en/omnivoice_alice/voice.json",
-    "en/omnivoice_connor/voice.json"
+    "en/omnivoice_connor/voice.json",
+    "en/omnivoice_en_sandra_dynamic/voice.json",
+    "en/omnivoice_en_victor_ancient/voice.json",
+    "en/omnivoice_en_joe_confident_idiot/voice.json",
+    "en/omnivoice_en_mini_lively/voice.json",
+    "en/omnivoice_en_evelyn_documentary/voice.json",
+    "en/omnivoice_en_marcus_trailer/voice.json",
+    "en/omnivoice_en_ava_product_guide/voice.json",
+    "en/omnivoice_en_harold_storyteller/voice.json",
+    "en/omnivoice_en_riley_social_host/voice.json",
+    "en/omnivoice_en_nora_bedtime/voice.json",
+    "es/omnivoice_es_sandra_dinamica/voice.json",
+    "es/omnivoice_es_juan_carlos_calido/voice.json",
+    "es/omnivoice_es_victor_antiguo/voice.json",
+    "es/omnivoice_es_mini_alegre/voice.json",
+    "es/omnivoice_es_lucia_documental/voice.json",
+    "es/omnivoice_es_mateo_trailer/voice.json",
+    "es/omnivoice_es_carmen_profesora/voice.json",
+    "es/omnivoice_es_diego_comico/voice.json",
+    "es/omnivoice_es_valeria_audiolibro/voice.json",
+    "es/omnivoice_es_rafael_cuento/voice.json"
   ]
 }

@@ -1,0 +1,32 @@
+{
+  "id": "omnivoice_en_victor_ancient",
+  "name": "Victor",
+  "engine": "omnivoice",
+  "language": "en",
+  "language_name": "English",
+  "type": "Designed voice",
+  "install_type": "engine_builtin",
+  "preview_audio": "preview.wav",
+  "ref_audio": "",
+  "ref_text": "The ancient gate opens, and Victor speaks from the shadows.",
+  "engine_voice_id": "design",
+  "speaker_id": "",
+  "model_id": "omnivoice",
+  "short_description": "Deep, malevolent and ancient",
+  "gender": "male",
+  "age_style": "ancient",
+  "voice_style": "dark_character",
+  "style_description": "A deep ancient malevolence voice with slow gravity, dark texture, and cinematic menace. Great for characters, animations, fantasy, horror, and dramatic storytelling.",
+  "instruct": "male, elderly, very low pitch",
+  "tags": [
+    "english",
+    "male",
+    "deep",
+    "dark",
+    "character",
+    "fantasy"
+  ],
+  "mode": "voice_design",
+  "source": "LocalText2Voice synthetic voice design preset",
+  "license_note": "Synthetic voice design preset. Do not use cloned third-party voices without permission."
+}

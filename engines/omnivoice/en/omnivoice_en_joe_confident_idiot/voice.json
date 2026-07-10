@@ -1,0 +1,32 @@
+{
+  "id": "omnivoice_en_joe_confident_idiot",
+  "name": "Joe",
+  "engine": "omnivoice",
+  "language": "en",
+  "language_name": "English",
+  "type": "Designed voice",
+  "install_type": "engine_builtin",
+  "preview_audio": "preview.wav",
+  "ref_audio": "",
+  "ref_text": "Listen, I am absolutely sure about this, even when I am totally wrong.",
+  "engine_voice_id": "design",
+  "speaker_id": "",
+  "model_id": "omnivoice",
+  "short_description": "Confident idiot",
+  "gender": "male",
+  "age_style": "adult",
+  "voice_style": "comedic_blunt",
+  "style_description": "An uneducated, oblivious American male voice. Endlessly opinionated, blunt, funny, annoying, and confidently incorrect.",
+  "instruct": "male, middle-aged, moderate pitch",
+  "tags": [
+    "english",
+    "male",
+    "comedy",
+    "blunt",
+    "character",
+    "american"
+  ],
+  "mode": "voice_design",
+  "source": "LocalText2Voice synthetic voice design preset",
+  "license_note": "Synthetic voice design preset. Do not use cloned third-party voices without permission."
+}

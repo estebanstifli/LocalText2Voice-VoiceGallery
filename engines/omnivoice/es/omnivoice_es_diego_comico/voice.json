@@ -1,0 +1,31 @@
+{
+  "id": "omnivoice_es_diego_comico",
+  "name": "Diego",
+  "engine": "omnivoice",
+  "language": "es",
+  "language_name": "Spanish",
+  "type": "Designed voice",
+  "install_type": "engine_builtin",
+  "preview_audio": "preview.wav",
+  "ref_audio": "",
+  "ref_text": "Yo lo tengo clarísimo, aunque probablemente no haya entendido nada.",
+  "engine_voice_id": "design",
+  "speaker_id": "",
+  "model_id": "omnivoice",
+  "short_description": "Cómico seguro y torpe",
+  "gender": "male",
+  "age_style": "adult",
+  "voice_style": "comedic_blunt",
+  "style_description": "Voz masculina cómica, demasiado segura de sí misma, torpe y opinadora. Graciosa, directa, un poco pesada y deliberadamente incorrecta.",
+  "instruct": "male, middle-aged, moderate pitch",
+  "tags": [
+    "spanish",
+    "male",
+    "comedy",
+    "blunt",
+    "character"
+  ],
+  "mode": "voice_design",
+  "source": "LocalText2Voice synthetic voice design preset",
+  "license_note": "Synthetic voice design preset. Do not use cloned third-party voices without permission."
+}

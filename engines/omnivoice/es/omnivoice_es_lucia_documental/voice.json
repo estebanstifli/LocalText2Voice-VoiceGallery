@@ -1,0 +1,31 @@
+{
+  "id": "omnivoice_es_lucia_documental",
+  "name": "Lucía",
+  "engine": "omnivoice",
+  "language": "es",
+  "language_name": "Spanish",
+  "type": "Designed voice",
+  "install_type": "engine_builtin",
+  "preview_audio": "preview.wav",
+  "ref_audio": "",
+  "ref_text": "Cada ciudad guarda una memoria que solo aparece cuando sabemos escuchar.",
+  "engine_voice_id": "design",
+  "speaker_id": "",
+  "model_id": "omnivoice",
+  "short_description": "Narradora documental clara",
+  "gender": "female",
+  "age_style": "adult",
+  "voice_style": "documentary",
+  "style_description": "Voz femenina clara, serena e inteligente para documental. Ritmo medido, buena dicción y tono de confianza para educación e historia.",
+  "instruct": "female, middle-aged, moderate pitch",
+  "tags": [
+    "spanish",
+    "female",
+    "documentary",
+    "education",
+    "clear"
+  ],
+  "mode": "voice_design",
+  "source": "LocalText2Voice synthetic voice design preset",
+  "license_note": "Synthetic voice design preset. Do not use cloned third-party voices without permission."
+}

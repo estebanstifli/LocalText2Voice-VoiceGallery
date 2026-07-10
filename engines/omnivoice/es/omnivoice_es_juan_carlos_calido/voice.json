@@ -1,0 +1,32 @@
+{
+  "id": "omnivoice_es_juan_carlos_calido",
+  "name": "Juan Carlos",
+  "engine": "omnivoice",
+  "language": "es",
+  "language_name": "Spanish",
+  "type": "Designed voice",
+  "install_type": "engine_builtin",
+  "preview_audio": "preview.wav",
+  "ref_audio": "",
+  "ref_text": "Hola, soy Juan Carlos, y te acompaño con un tono cercano y natural.",
+  "engine_voice_id": "design",
+  "speaker_id": "",
+  "model_id": "omnivoice",
+  "short_description": "Cálido y conversacional",
+  "gender": "male",
+  "age_style": "middle_aged",
+  "voice_style": "warm_conversational",
+  "style_description": "Hablante latinoamericano de mediana edad. Tono cálido, agradable y conversacional. Ideal para narraciones, redes sociales y cursos cercanos.",
+  "instruct": "male, middle-aged, moderate pitch",
+  "tags": [
+    "spanish",
+    "male",
+    "latin",
+    "warm",
+    "conversation",
+    "course"
+  ],
+  "mode": "voice_design",
+  "source": "LocalText2Voice synthetic voice design preset",
+  "license_note": "Synthetic voice design preset. Do not use cloned third-party voices without permission."
+}

@@ -12,6 +12,10 @@
   "engine_voice_id": "Ryan",
   "speaker_id": "Ryan",
   "model_id": "custom_voice_0_6b",
+  "short_description": "Built-in model speaker",
+  "gender": "",
+  "age_style": "",
+  "voice_style": "",
   "tags": [
     "german",
     "qwen"

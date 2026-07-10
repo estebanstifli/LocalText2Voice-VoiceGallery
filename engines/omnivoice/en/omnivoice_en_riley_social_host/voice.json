@@ -1,0 +1,31 @@
+{
+  "id": "omnivoice_en_riley_social_host",
+  "name": "Riley",
+  "engine": "omnivoice",
+  "language": "en",
+  "language_name": "English",
+  "type": "Designed voice",
+  "install_type": "engine_builtin",
+  "preview_audio": "preview.wav",
+  "ref_audio": "",
+  "ref_text": "Here is the quick version, and yes, this part is actually useful.",
+  "engine_voice_id": "design",
+  "speaker_id": "",
+  "model_id": "omnivoice",
+  "short_description": "Bright social media host",
+  "gender": "neutral",
+  "age_style": "young_adult",
+  "voice_style": "upbeat_social",
+  "style_description": "A bright social media host voice. Fast enough to feel modern, but still clear, friendly, and easy to follow.",
+  "instruct": "young adult, high pitch",
+  "tags": [
+    "english",
+    "neutral",
+    "social",
+    "upbeat",
+    "short-form"
+  ],
+  "mode": "voice_design",
+  "source": "LocalText2Voice synthetic voice design preset",
+  "license_note": "Synthetic voice design preset. Do not use cloned third-party voices without permission."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "omnivoice_en_nora_bedtime",
+  "name": "Nora",
+  "engine": "omnivoice",
+  "language": "en",
+  "language_name": "English",
+  "type": "Designed voice",
+  "install_type": "engine_builtin",
+  "preview_audio": "preview.wav",
+  "ref_audio": "",
+  "ref_text": "The stars were soft above the rooftops, and the city finally slept.",
+  "engine_voice_id": "design",
+  "speaker_id": "",
+  "model_id": "omnivoice",
+  "short_description": "Soft bedtime narrator",
+  "gender": "female",
+  "age_style": "adult",
+  "voice_style": "gentle_bedtime",
+  "style_description": "A soft, soothing female bedtime narrator. Gentle, intimate, slow, and peaceful for sleep stories and relaxing audiobooks.",
+  "instruct": "female, middle-aged, moderate pitch",
+  "tags": [
+    "english",
+    "female",
+    "soft",
+    "sleep",
+    "relaxing",
+    "audiobook"
+  ],
+  "mode": "voice_design",
+  "source": "LocalText2Voice synthetic voice design preset",
+  "license_note": "Synthetic voice design preset. Do not use cloned third-party voices without permission."
+}

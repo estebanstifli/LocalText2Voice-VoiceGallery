@@ -1,0 +1,32 @@
+{
+  "id": "omnivoice_es_mini_alegre",
+  "name": "Mini",
+  "engine": "omnivoice",
+  "language": "es",
+  "language_name": "Spanish",
+  "type": "Designed voice",
+  "install_type": "engine_builtin",
+  "preview_audio": "preview.wav",
+  "ref_audio": "",
+  "ref_text": "Hola, soy Mini, y hoy vamos a vivir una aventura pequeñita.",
+  "engine_voice_id": "design",
+  "speaker_id": "",
+  "model_id": "omnivoice",
+  "short_description": "Niña alegre y adorable",
+  "gender": "female",
+  "age_style": "child",
+  "voice_style": "playful_character",
+  "style_description": "Voz de niña alegre, adorable y llena de energía. Natural, inocente, juguetona y expresiva para animación, juegos, cuentos y educación infantil.",
+  "instruct": "female, child, high pitch",
+  "tags": [
+    "spanish",
+    "female",
+    "child",
+    "cute",
+    "animation",
+    "edtech"
+  ],
+  "mode": "voice_design",
+  "source": "LocalText2Voice synthetic voice design preset",
+  "license_note": "Synthetic voice design preset. Do not use cloned third-party voices without permission."
+}

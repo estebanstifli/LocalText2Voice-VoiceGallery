@@ -1,6 +1,6 @@
 {
   "id": "omnivoice_adrian",
-  "name": "Adrian Reference",
+  "name": "Adrian",
   "engine": "omnivoice",
   "language": "en",
   "language_name": "English",
@@ -9,6 +9,7 @@
   "ref_audio": "reference.wav",
   "preview_audio": "preview.wav",
   "ref_text": "Hello, this is a short sample for audiobook narration.",
+  "short_description": "Reference voice sample",
   "gender": "",
   "age_style": "",
   "voice_style": "narrator",
