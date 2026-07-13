@@ -1,0 +1,33 @@
+{
+  "id": "omnivoice_en_maria_meditation",
+  "name": "Maria",
+  "engine": "omnivoice",
+  "language": "en",
+  "language_name": "English",
+  "type": "Reference voice",
+  "install_type": "reference_audio",
+  "preview_audio": "preview.wav",
+  "ref_audio": "reference.wav",
+  "ref_text": "Close your eyes, breathe in slowly, and let every worry drift away with each gentle breath.",
+  "engine_voice_id": "",
+  "speaker_id": "",
+  "model_id": "omnivoice",
+  "short_description": "Calm meditation guide",
+  "gender": "female",
+  "age_style": "middle_aged",
+  "voice_style": "meditation",
+  "style_description": "A calm female voice for meditation, relaxation, breathing exercises, and soothing narration.",
+  "tags": [
+    "english",
+    "female",
+    "middle_aged",
+    "meditation",
+    "relaxation",
+    "calm",
+    "wellness"
+  ],
+  "mode": "voice_cloning_reference",
+  "source": "LocalText2Voice user-created reference voice",
+  "created_for": "local_audiobook_tts_gallery",
+  "license_note": "User-created reference voice contributed for LocalText2Voice voice gallery. Do not use cloned third-party voices without permission."
+}
