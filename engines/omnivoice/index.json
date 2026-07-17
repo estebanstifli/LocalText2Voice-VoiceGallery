@@ -24,16 +24,18 @@
     "es/omnivoice_es_victor_antiguo/voice.json",
     "es/omnivoice_es_mini_alegre/voice.json",
     "es/omnivoice_es_lucia_documental/voice.json",
-    "es/omnivoice_es_mateo_trailer/voice.json",
     "es/omnivoice_es_carmen_profesora/voice.json",
     "es/omnivoice_es_diego_comico/voice.json",
     "es/omnivoice_es_valeria_audiolibro/voice.json",
-    "es/omnivoice_es_rafael_cuento/voice.json",
     "en/omnivoice_en_crime_narrator/voice.json",
     "en/omnivoice_en_maria_meditation/voice.json",
     "en/omnivoice_en_susan_meditation/voice.json",
     "en/omnivoice_en_monster_character/voice.json",
     "en/omnivoice_en_teacher_kids/voice.json",
-    "en/omnivoice_en_cartoon_child/voice.json"
+    "en/omnivoice_en_cartoon_child/voice.json",
+    "ru/omnivoice_ru_russian_man/voice.json",
+    "ru/omnivoice_ru_russian_woman/voice.json",
+    "en/omnivoice_en_hacker_man/voice.json",
+    "es/omnivoice_es_relax_woman/voice.json"
   ]
 }
