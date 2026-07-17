@@ -1,0 +1,33 @@
+{
+  "id": "omnivoice_en_hacker_man",
+  "name": "Hacker Man",
+  "engine": "omnivoice",
+  "language": "en",
+  "language_name": "English",
+  "type": "Reference voice",
+  "install_type": "reference_audio",
+  "preview_audio": "preview.wav",
+  "ref_audio": "reference.wav",
+  "ref_text": "I’m inside the system. The firewall is down, the cameras are looping, and we have less than sixty seconds before they detect the breach.",
+  "engine_voice_id": "",
+  "speaker_id": "",
+  "model_id": "omnivoice",
+  "short_description": "Cybersecurity thriller character",
+  "gender": "male",
+  "age_style": "middle_aged",
+  "voice_style": "cyber_thriller",
+  "style_description": "A tense male hacker character for cybersecurity, techno-thriller, and action scenes.",
+  "tags": [
+    "english",
+    "male",
+    "middle_aged",
+    "hacker",
+    "cybersecurity",
+    "thriller",
+    "character"
+  ],
+  "mode": "voice_cloning_reference",
+  "source": "LocalText2Voice user-created reference voice",
+  "created_for": "local_audiobook_tts_gallery",
+  "license_note": "User-created reference voice contributed for LocalText2Voice voice gallery. Do not use cloned third-party voices without permission."
+}

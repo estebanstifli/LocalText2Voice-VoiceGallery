@@ -10,7 +10,7 @@ Current seed:
 - Qwen built-in speaker/language combinations with generated previews.
 - Piper voices discovered from the LocalText2Voice development workspace with previews.
 
-Current preview coverage: 138 of 138 direct catalog entries.
+Current preview coverage: 149 of 149 direct catalog entries.
 
 Validate before pushing:
 

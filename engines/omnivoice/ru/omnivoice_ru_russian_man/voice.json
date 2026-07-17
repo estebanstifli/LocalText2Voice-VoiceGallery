@@ -1,0 +1,32 @@
+{
+  "id": "omnivoice_ru_russian_man",
+  "name": "Russian Man",
+  "engine": "omnivoice",
+  "language": "ru",
+  "language_name": "Russian",
+  "type": "Reference voice",
+  "install_type": "reference_audio",
+  "preview_audio": "preview.wav",
+  "ref_audio": "reference.wav",
+  "ref_text": "Тихий ветер гуляет по улицам старого города. Скоро наступит вечер, и в окнах зажгутся тёплые огни.",
+  "engine_voice_id": "",
+  "speaker_id": "",
+  "model_id": "omnivoice",
+  "short_description": "Russian male narrator",
+  "gender": "male",
+  "age_style": "middle_aged",
+  "voice_style": "storyteller",
+  "style_description": "A measured Russian male narrator for stories, documentaries, and audiobooks.",
+  "tags": [
+    "russian",
+    "male",
+    "middle_aged",
+    "storyteller",
+    "narration",
+    "audiobook"
+  ],
+  "mode": "voice_cloning_reference",
+  "source": "LocalText2Voice user-created reference voice",
+  "created_for": "local_audiobook_tts_gallery",
+  "license_note": "User-created reference voice contributed for LocalText2Voice voice gallery. Do not use cloned third-party voices without permission."
+}
