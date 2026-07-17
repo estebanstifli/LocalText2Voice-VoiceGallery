@@ -36,6 +36,9 @@
     "ru/omnivoice_ru_russian_man/voice.json",
     "ru/omnivoice_ru_russian_woman/voice.json",
     "en/omnivoice_en_hacker_man/voice.json",
-    "es/omnivoice_es_relax_woman/voice.json"
+    "es/omnivoice_es_relax_woman/voice.json",
+    "es/omnivoice_es_azahara/voice.json",
+    "es/omnivoice_es_asun/voice.json",
+    "es/omnivoice_es_esteban/voice.json"
   ]
 }
